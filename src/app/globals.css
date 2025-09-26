@@ -1,0 +1,177 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+  --radius: 0.5rem;
+
+  --background: oklch(1.00000 0.00000 0);
+  --foreground: oklch(0.14100 0.00500 285.82300);
+
+  --card: oklch(1.00000 0.00000 0);
+  --card-foreground: oklch(0.14100 0.00500 285.82300);
+
+  --popover: oklch(1.00000 0.00000 0);
+  --popover-foreground: oklch(0.14100 0.00500 285.82300);
+
+  --primary: oklch(0.45230 0.16335 265.20307);
+  --primary-foreground: oklch(0.98500 0.00000 0.00000);
+
+  --secondary: oklch(0.92196 0.00663 296.95006);
+  --secondary-foreground: oklch(0.14100 0.00500 285.82300);
+
+  --accent: oklch(0.92917 0.00645 217.78264);
+  --accent-foreground: oklch(0.14100 0.00500 285.82300);
+
+  --destructive: oklch(0.70236 0.16909 27.78861);
+  --destructive-foreground: oklch(0.98500 0.00000 0.00000);
+
+  --muted: oklch(0.96884 0.00104 270.11175);
+  --muted-foreground: oklch(0.14100 0.00500 285.82300);
+
+  --border: oklch(0.92005 0.00494 270.07660);
+  --input: oklch(0.92005 0.00494 270.07660);
+
+  --ring: oklch(0.45230 0.16335 265.20307);
+
+  /* Copilot Kit variables */
+  --copilot-kit-primary-color: var(--primary);
+  --copilot-kit-contrast-color: var(--primary-foreground);
+  --copilot-kit-background-color: var(--background);
+  --copilot-kit-secondary-color: var(--secondary);
+  --copilot-kit-secondary-contrast-color: var(--secondary-foreground);
+  --copilot-kit-separator-color: var(--border);
+  --copilot-kit-muted-color: var(--muted);
+
+  /* Charts and sidebar */
+  --chart-1: var(--primary);
+  --chart-2: var(--secondary);
+  --chart-3: var(--accent);
+  --chart-4: oklch(0.7 0.15 90);
+  --chart-5: oklch(0.6 0.12 300);
+
+  --sidebar: var(--background);
+  --sidebar-foreground: var(--foreground);
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: var(--primary-foreground);
+  --sidebar-accent: var(--accent);
+  --sidebar-accent-foreground: var(--accent-foreground);
+  --sidebar-border: var(--border);
+  --sidebar-ring: var(--ring);
+}
+
+.dark {
+  --background: oklch(0.16947 0.00642 269.77073);
+  --foreground: oklch(0.98500 0.00000 0.00000);
+
+  --card: oklch(0.20932 0.00964 269.68422);
+  --card-foreground: oklch(0.98500 0.00000 0.00000);
+
+  --popover: oklch(0.20007 0.00656 269.82318);
+  --popover-foreground: oklch(0.98500 0.00000 0.00000);
+
+  --primary: oklch(0.48356 0.17648 265.15157);
+  --primary-foreground: oklch(0.98500 0.00000 0.00000);
+
+  --secondary: oklch(0.19464 0.09637 283.91966);
+  --secondary-foreground: oklch(0.98500 0.00000 0.00000);
+
+  --accent: oklch(0.29876 0.05514 224.46405);
+  --accent-foreground: oklch(0.98500 0.00000 0.00000);
+
+  --destructive: oklch(0.70236 0.16909 27.78861);
+  --destructive-foreground: oklch(0.98500 0.00000 0.00000);
+
+  --muted: oklch(0.26077 0.01370 269.61291);
+  --muted-foreground: oklch(0.98500 0.00000 0.00000);
+
+  --border: oklch(0.27202 0.01075 269.75358);
+  --input: oklch(0.27202 0.01075 269.75358);
+
+  --ring: oklch(0.48356 0.17648 265.15157);
+
+  /* Copilot Kit variables */
+  --copilot-kit-primary-color: var(--primary);
+  --copilot-kit-contrast-color: var(--primary-foreground);
+  --copilot-kit-background-color: var(--background);
+  --copilot-kit-secondary-color: var(--secondary);
+  --copilot-kit-secondary-contrast-color: var(--secondary-foreground);
+  --copilot-kit-separator-color: var(--border);
+  --copilot-kit-muted-color: var(--muted);
+
+  --chart-1: var(--primary);
+  --chart-2: var(--secondary);
+  --chart-3: var(--accent);
+  --chart-4: oklch(0.7 0.15 90);
+  --chart-5: oklch(0.6 0.12 300);
+
+  --sidebar: var(--background);
+  --sidebar-foreground: var(--foreground);
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: var(--primary-foreground);
+  --sidebar-accent: var(--accent);
+  --sidebar-accent-foreground: var(--accent-foreground);
+  --sidebar-border: var(--border);
+  --sidebar-ring: var(--ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+.copilot-themed {
+  --copilot-kit-primary-color: var(--primary);
+  --copilot-kit-contrast-color: var(--primary-foreground);
+  --copilot-kit-background-color: var(--background);
+  --copilot-kit-secondary-color: var(--secondary);
+  --copilot-kit-secondary-contrast-color: var(--secondary-foreground);
+  --copilot-kit-separator-color: var(--border);
+  --copilot-kit-muted-color: var(--muted);
+}
